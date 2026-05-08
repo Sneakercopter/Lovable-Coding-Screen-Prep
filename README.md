@@ -1,4 +1,4 @@
-# Lovable Coding-Screen Prep
+# Coding-Screen Prep
 
 A small Claude Code workspace for practising Lovable-style JavaScript coding screens. Two skills work together: one generates fresh challenges, the other runs you through a realistic mock interview against any challenge you've already generated.
 
