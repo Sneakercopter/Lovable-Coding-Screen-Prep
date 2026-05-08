@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Scripts/create-new-job.sh *)"
+    ]
+  }
+}

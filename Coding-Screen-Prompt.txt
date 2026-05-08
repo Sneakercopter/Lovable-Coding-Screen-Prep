@@ -1,0 +1,5 @@
+<THIS IS A PLACEHOLDER>
+
+You will have a 30 minute Javascript intereview
+
+Describe the logic clearly, walk through solutions and ask as many questions as you need
